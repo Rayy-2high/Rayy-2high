@@ -20,6 +20,7 @@ backend dev, game dev, and currently learning frontend to become a fullstack dev
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+[![Git](https://img.shields.io/badge/Git_Cola-F05032?style=flat&logo=git&logoColor=white)](https://git-cola.github.io)
 
 ## currently
 
@@ -28,10 +29,10 @@ backend dev, game dev, and currently learning frontend to become a fullstack dev
 - 📺 rewatching: Neon Genesis Evangelion
 
 
-> "Music is good. It refreshes the heart of man."
+> "Humans cannot create anything out of nothingness."
 > Kaworu Nagisa, *Neon Genesis Evangelion*
 
-## find me
+## Find me 🔍
 
 - Discord: **@ray.ux_**
 - X: [@ryven_v](https://x.com/ryven_v)
